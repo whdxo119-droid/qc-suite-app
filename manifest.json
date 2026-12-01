@@ -1,0 +1,24 @@
+{
+  "name": "품질관리팀 업무통합",
+  "short_name": "품질업무",
+  "description": "품질관리팀 일일 업무현황, 기한관리, 시간외 근무, KPI, 반품·불만, 실사 지적사항, 원료 무시험, 인원관리 통합 앱",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef0f3",
+  "theme_color": "#16212c",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
