@@ -1,0 +1,25 @@
+{
+  "name": "품질관리팀 업무관리",
+  "short_name": "품질관리팀 업무",
+  "description": "품질관리팀 통합 업무관리 (구글 드라이브 백업 연동)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16212c",
+  "theme_color": "#16212c",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "orientation": "any"
+}
